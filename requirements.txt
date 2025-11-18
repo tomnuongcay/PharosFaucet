@@ -1,0 +1,5 @@
+eth_account==0.13.7
+eth_utils==5.3.1
+fake_useragent==2.2.0
+Requests==2.32.5
+web3==7.14.0
